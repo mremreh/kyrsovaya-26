@@ -1,0 +1,1489 @@
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.12.6)  13 DEC 2026 15:35
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**main.tex
+(./main.tex
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-11-26>
+(c:/texlive/2026/texmf-dist/tex/latex/extsizes/extreport.cls
+Document Class: extreport 1996/10/08 v1.0 Non Standard LaTeX document class
+(c:/texlive/2026/texmf-dist/tex/latex/extsizes/size14.clo
+File: size14.clo 1999/11/11 v1.4a NON-Standard LaTeX file (size option)
+)
+(c:/texlive/2026/texmf-dist/tex/latex/base/exscale.sty
+Package: exscale 2025/12/24 v2.1j Standard LaTeX package exscale
+LaTeX Font Info:    Redeclaring symbol font `largesymbols' on input line 57.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/cmex/m/n on input line 57.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> OMX/cmex/m/n on input line 57.
+\big@size=\dimen150
+)
+\c@part=\count273
+\c@chapter=\count274
+\c@section=\count275
+\c@subsection=\count276
+\c@subsubsection=\count277
+\c@paragraph=\count278
+\c@subparagraph=\count279
+\c@figure=\count280
+\c@table=\count281
+\abovecaptionskip=\skip50
+\belowcaptionskip=\skip51
+\bibindent=\dimen151
+) (./timcw.sty
+Package: timcw Course work style
+
+(c:/texlive/2026/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLa
+TeX and XeLaTeX
+\babel@savecnt=\count282
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
+ne 2100.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
+ne 2102.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
+e 2104.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
+e 2105.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
+on input line 2106.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
+on input line 2108.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
+on input line 2133.
+\U@D=\dimen152
+\l@unhyphenated=\language91
+
+(c:/texlive/2026/texmf-dist/tex/generic/babel/xebabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count283
+
+(c:/texlive/2026/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
+(c:/texlive/2026/texmf-dist/tex/generic/babel/locale/ru/babel-russian.tex)
+Package babel Info: Importing font and identification data for 'english'
+(babel)             from babel-en.ini. Reported on input line 4485.
+
+(c:/texlive/2026/texmf-dist/tex/generic/babel-english/english.ldf
+Language: english 2017/06/06 v3.3r English support from the babel system
+Package babel Info: Hyphen rules for 'canadian' set to \l@english
+(babel)             (\language0). Reported on input line 102.
+Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
+(babel)             (\language22). Reported on input line 105.
+Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
+(babel)             (\language22). Reported on input line 108.
+)
+Package babel Info: Importing font and identification data for 'russian'
+(babel)             from babel-ru.ini. Reported on input line 4485.
+
+(c:/texlive/2026/texmf-dist/tex/generic/babel-russian/russianb.ldf
+File: russianb.ldf 2021/01/10 1.3m Russian support for the Babel system
+Language: russian 2020/09/09 1.3k Russian support for the Babel system
+Package babel Info: Making " an active character on input line 124.
+Package babel Info: Default for \cyrdash is provided on input line 163.
+)
+(c:/texlive/2026/texmf-dist/tex/generic/babel/cyrl2uni.def
+File: cyrl2uni.def 2026/05/03 v0.3 Map to Unicode from Cyrillic LICR
+))
+(c:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.sty
+Package: fontspec 2026/08/11 v2.9h Font selection for XeLaTeX and LuaLaTeX
+
+(c:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+Package: fontspec-xetex 2026/08/11 v2.9h Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count284
+\l__fontspec_language_int=\count285
+\l__fontspec_strnum_int=\count286
+\l__fontspec_tmp_int=\count287
+\l__fontspec_tmpa_int=\count288
+\l__fontspec_tmpb_int=\count289
+\l__fontspec_tmpc_int=\count290
+\l__fontspec_em_int=\count291
+\l__fontspec_emdef_int=\count292
+\l__fontspec_strong_int=\count293
+\l__fontspec_strongdef_int=\count294
+\l__fontspec_tmpa_dim=\dimen153
+\l__fontspec_tmpb_dim=\dimen154
+\l__fontspec_tmpc_dim=\dimen155
+
+(c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
+)
+(c:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+(c:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2026/11/24 v6.3a Page Geometry
+
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2026-06-01 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(c:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2026/10/27 v1.7 ifvtex compatibility package
+
+(c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2026/11/17 v1.0h TeX engine tests
+))
+\Gm@cnth=\count295
+\Gm@cntv=\count296
+\c@Gm@tempcnt=\count297
+\Gm@bindingoffset=\dimen156
+\Gm@wd@mp=\dimen157
+\Gm@odd@mp=\dimen158
+\Gm@even@mp=\dimen159
+\Gm@layoutwidth=\dimen160
+\Gm@layoutheight=\dimen161
+\Gm@layouthoffset=\dimen162
+\Gm@layoutvoffset=\dimen163
+\Gm@dimlist=\toks18
+)
+(c:/texlive/2026/texmf-dist/tex/latex/t2/misccorr.sty
+Package: misccorr 1999/09/23 v0.1 misc corrections for russian typesetting
+
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks19
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(c:/texlive/2026/texmf-dist/tex/latex/tools/enumerate.sty
+Package: enumerate 2026-06-01 v3.00 enumerate extensions (DPC)
+\@enLab=\toks20
+)
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 29 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 38 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 40 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 40 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 40 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 40 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 40 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 40 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 40 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 47 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 48 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 49 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 50 replaced by U+FFFD.
+\c@rlistctr=\count298
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 228 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 266 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+Invalid UTF-8 byte or sequence at line 304 replaced by U+FFFD.
+)
+(c:/texlive/2026/texmf-dist/tex/latex/tools/indentfirst.sty
+Package: indentfirst 2023/07/02 v1.03 Indent first paragraph (DPC)
+)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 106.
+
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-def/xetex.def
+File: xetex.def 2025/11/01 v5.0p Graphics/color driver for xetex
+))
+\Gin@req@height=\dimen164
+\Gin@req@width=\dimen165
+)
+(c:/texlive/2026/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+)
+(c:/texlive/2026/texmf-dist/tex/latex/titlesec/titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box53
+\beforetitleunit=\skip52
+\aftertitleunit=\skip53
+\ttl@plus=\dimen166
+\ttl@minus=\dimen167
+\ttl@toksa=\toks21
+\titlewidth=\dimen168
+\titlewidthlast=\dimen169
+\titlewidthfirst=\dimen170
+)
+(c:/texlive/2026/texmf-dist/tex/latex/tocloft/tocloft.sty
+Package: tocloft 2026-10-30 v3.0d parameterised ToC, etc., typesetting
+
+(c:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count299
+)
+Package tocloft Info: The document has chapter divisions on input line 63.
+\cftparskip=\skip54
+\cftbeforetoctitleskip=\skip55
+\cftaftertoctitleskip=\skip56
+\cftbeforepartskip=\skip57
+\cftpartnumwidth=\skip58
+\cftpartindent=\skip59
+\cftbeforechapskip=\skip60
+\cftchapindent=\skip61
+\cftchapnumwidth=\skip62
+\cftbeforesecskip=\skip63
+\cftsecindent=\skip64
+\cftsecnumwidth=\skip65
+\cftbeforesubsecskip=\skip66
+\cftsubsecindent=\skip67
+\cftsubsecnumwidth=\skip68
+\cftbeforesubsubsecskip=\skip69
+\cftsubsubsecindent=\skip70
+\cftsubsubsecnumwidth=\skip71
+\cftbeforeparaskip=\skip72
+\cftparaindent=\skip73
+\cftparanumwidth=\skip74
+\cftbeforesubparaskip=\skip75
+\cftsubparaindent=\skip76
+\cftsubparanumwidth=\skip77
+\cftbeforeloftitleskip=\skip78
+\cftafterloftitleskip=\skip79
+\cftbeforefigskip=\skip80
+\cftfigindent=\skip81
+\cftfignumwidth=\skip82
+\c@lofdepth=\count300
+\c@lotdepth=\count301
+\cftbeforelottitleskip=\skip83
+\cftafterlottitleskip=\skip84
+\cftbeforetabskip=\skip85
+\cfttabindent=\skip86
+\cfttabnumwidth=\skip87
+)
+\tocchaplen=\skip88
+
+Missing character: There is no Г (U+0413) in font [lmroman12-regular]:mapping=t
+ex-text;!
+Missing character: There is no л (U+043B) in font [lmroman12-regular]:mapping=t
+ex-text;!
+Missing character: There is no а (U+0430) in font [lmroman12-regular]:mapping=t
+ex-text;!
+Missing character: There is no в (U+0432) in font [lmroman12-regular]:mapping=t
+ex-text;!
+Missing character: There is no а (U+0430) in font [lmroman12-regular]:mapping=t
+ex-text;!
+)
+
+Package fontspec Info: 
+(fontspec)             Font family 'TimesNewRoman(0)' created for font 'Times
+(fontspec)             New Roman' with options [Ligatures=TeX,Ligatures=TeX].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.: <->"Times New
+(fontspec)             Roman/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.: <->"Times New
+(fontspec)             Roman/OT:script=latn;language=dflt;+smcp;mapping=tex-tex
+t;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.: <->"Times New
+(fontspec)             Roman/B/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.: <->"Times
+(fontspec)             New
+(fontspec)             Roman/B/OT:script=latn;language=dflt;+smcp;mapping=tex-t
+ext;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.: <->"Times New
+(fontspec)             Roman/I/OT:script=latn;language=dflt;mapping=tex-text;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->"Times New
+(fontspec)             Roman/I/OT:script=latn;language=dflt;+smcp;mapping=tex-t
+ext;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->"Times New
+(fontspec)             Roman/BI/OT:script=latn;language=dflt;mapping=tex-text;"
+
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->"Times New
+(fontspec)             Roman/BI/OT:script=latn;language=dflt;+smcp;mapping=tex-
+text;"
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'Arial(0)' created for font 'Arial' with
+(fontspec)             options [Ligatures=TeX,Ligatures=TeX].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"Arial/OT:script=latn;language=dflt;mapping=tex-text;
+"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->"Arial/OT:script=latn;language=dflt;+smcp;mapping=tex
+-text;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"Arial/B/OT:script=latn;language=dflt;mapping=tex-tex
+t;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->"Arial/B/OT:script=latn;language=dflt;+smcp;mapping=t
+ex-text;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"Arial/I/OT:script=latn;language=dflt;mapping=tex-tex
+t;"
+(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
+(fontspec)             <->"Arial/I/OT:script=latn;language=dflt;+smcp;mapping=t
+ex-text;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"Arial/BI/OT:script=latn;language=dflt;mapping=tex-te
+xt;"
+(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
+(fontspec)             <->"Arial/BI/OT:script=latn;language=dflt;+smcp;mapping=
+tex-text;"
+
+
+Package fontspec Info: 
+(fontspec)             Courier New scale = 1.057736691617404.
+
+
+Package fontspec Info: 
+(fontspec)             Courier New scale = 1.057736691617404.
+
+
+Package fontspec Info: 
+(fontspec)             Courier New/B scale = 1.008809604045821.
+
+
+Package fontspec Info: 
+(fontspec)             Courier New/I scale = 1.057736691617404.
+
+
+Package fontspec Info: 
+(fontspec)             Courier New/BI scale = 1.008809604045821.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'CourierNew(0)' created for font 'Courier
+(fontspec)             New' with options
+(fontspec)             [WordSpace={1,0,0},HyphenChar=None,PunctuationSpace=Word
+Space,Scale=MatchLowercase].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[1.057736691617404]"Courier
+(fontspec)             New/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[1.008809604045821]"Courier
+(fontspec)             New/B/OT:script=latn;language=dflt;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->s*[1.057736691617404]"Courier
+(fontspec)             New/I/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[1.008809604045821]"Courier
+(fontspec)             New/BI/OT:script=latn;language=dflt;"
+
+ (c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2026-08-26 v2.18e AMS math features
+\@mathmargin=\skip89
+
+For additional information on amsmath, use the `?' option.
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2026/06/26 v2.01 AMS text
+
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks22
+\ex@=\dimen171
+))
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen172
+)
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count302
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count303
+\leftroot@=\count304
+LaTeX Info: Redefining \overline on input line 370.
+LaTeX Info: Redefining \colon on input line 381.
+\classnum@=\count305
+\DOTSCASE@=\count306
+LaTeX Info: Redefining \ldots on input line 467.
+LaTeX Info: Redefining \dots on input line 470.
+LaTeX Info: Redefining \cdots on input line 591.
+\Mathstrutbox@=\box54
+\strutbox@=\box55
+LaTeX Info: Redefining \big on input line 693.
+LaTeX Info: Redefining \Big on input line 694.
+LaTeX Info: Redefining \bigg on input line 695.
+LaTeX Info: Redefining \Bigg on input line 696.
+\big@size=\dimen173
+LaTeX Font Info:    Redeclaring font encoding OML on input line 714.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 715.
+\macc@depth=\count307
+LaTeX Info: Redefining \bmod on input line 876.
+LaTeX Info: Redefining \pmod on input line 881.
+LaTeX Info: Redefining \smash on input line 911.
+LaTeX Info: Redefining \relbar on input line 941.
+LaTeX Info: Redefining \Relbar on input line 942.
+\c@MaxMatrixCols=\count308
+\dotsspace@=\muskip17
+\c@parentequation=\count309
+\dspbrk@lvl=\count310
+\tag@help=\toks23
+\row@=\count311
+\column@=\count312
+\maxfields@=\count313
+\andhelp@=\toks24
+\eqnshift@=\dimen174
+\alignsep@=\dimen175
+\tagshift@=\dimen176
+\tagwidth@=\dimen177
+\totwidth@=\dimen178
+\lineht@=\dimen179
+\@envbody=\toks25
+\multlinegap=\skip90
+\multlinetaggap=\skip91
+\mathdisplay@stack=\toks26
+LaTeX Info: Redefining \[ on input line 2937.
+LaTeX Info: Redefining \] on input line 2938.
+)
+(c:/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: xetex.def on input line 274.
+
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(c:/texlive/2026/texmf-dist/tex/latex/tools/array.sty
+Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen180
+\ar@mcellbox=\box56
+\extrarowheight=\dimen181
+\NC@list=\toks27
+\extratabsurround=\skip92
+\backup@length=\skip93
+\ar@cellbox=\box57
+)
+(c:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen182
+\lightrulewidth=\dimen183
+\cmidrulewidth=\dimen184
+\belowrulesep=\dimen185
+\belowbottomsep=\dimen186
+\aboverulesep=\dimen187
+\abovetopsep=\dimen188
+\cmidrulesep=\dimen189
+\cmidrulekern=\dimen190
+\defaultaddspace=\dimen191
+\@cmidla=\count314
+\@cmidlb=\count315
+\@aboverulesep=\dimen192
+\@belowrulesep=\dimen193
+\@thisruleclass=\count316
+\@lastruleclass=\count317
+\@thisrulewidth=\dimen194
+)
+(c:/texlive/2026/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(c:/texlive/2026/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen195
+\captionmargin=\dimen196
+\caption@leftmargin=\dimen197
+\caption@rightmargin=\dimen198
+\caption@width=\dimen199
+\caption@indent=\dimen256
+\caption@parindent=\dimen257
+\caption@hangindent=\dimen258
+Package caption Info: Unknown document class (or package),
+(caption)             standard defaults will be used.
+Package caption Info: \@makecaption = \long macro:#1#2->\vskip \abovecaptionski
+p \sbox \@tempboxa {#1. #2}\ifdim \wd \@tempboxa >\hsize #1. #2\par \else \glob
+al \@minipagefalse \hb@xt@ \hsize {\hfil \box \@tempboxa \hfil }\fi \vskip \bel
+owcaptionskip  on input line 1175.
+)
+
+Package caption Warning: Unknown document class (or package),
+(caption)                standard defaults will be used.
+See the caption package documentation for explanation.
+
+\c@caption@flags=\count318
+\c@continuedfloat=\count319
+) (c:/texlive/2026/texmf-dist/tex/latex/chngcntr/chngcntr.sty
+Package: chngcntr 2026/10/19 v1.1b change counter resetting
+Package chngcntr Info: \counterwithout already defined.
+(chngcntr)             Quitting chngcntr on input line 21.
+)
+(c:/texlive/2026/texmf-dist/tex/latex/enumitem/enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip94
+\enit@outerparindent=\dimen259
+\enit@toks=\toks28
+\enit@inbox=\box58
+\enit@count@id=\count320
+\enitdp@description=\count321
+)
+(c:/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty
+Package: placeins 2005/04/18  v 2.2
+)
+(c:/texlive/2026/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+Package caption Info: Option `declare type' requires the `newfloat' package on 
+input line 60.
+
+(c:/texlive/2026/texmf-dist/tex/latex/newfloat/newfloat.sty
+Package: newfloat 2023/10/01 v1.2 Defining new floating environments (AR)
+Package newfloat Info: Unsupported document class, or \@chapter 
+(newfloat)             was already redefined by another package.
+Package newfloat Info: \@chapter = macro:[#1]#2->\ifnum \c@secnumdepth >\m@ne \
+if@mainmatter \refstepcounter {chapter}\typeout {\@chapapp \space \thechapter .
+}\addcontentsline {toc}{chapter}{\protect \numberline {\thechapter \postchapter
+ }\if@longtoc #2\else #1\fi }\else \addcontentsline {toc}{chapter}{\if@longtoc 
+#2\else #1\fi }\fi \else \addcontentsline {toc}{chapter}{\if@longtoc #2\else #1
+\fi } \fi \chaptermark {#1}\addtocontents {lof}{\protect \addvspace {10\p@ }}\a
+ddtocontents {lot}{\protect \addvspace {10\p@ }}\if@twocolumn \@topnewpage [\@m
+akechapterhead {#2}]\else \@makechapterhead {#2}\@afterheading \fi .
+Package newfloat Info: \Hy@org@chapter = undefined.
+Package newfloat Info: \algocf@original@chapter = undefined.
+)
+Package newfloat Info: New float `codeimg' with options `' on input line 60.
+\c@codeimg=\count322
+\newfloat@ftype=\count323
+Package newfloat Info: float type `codeimg'=8 on input line 60.
+\c@locodeimgdepth=\count324
+
+(c:/texlive/2026/texmf-dist/tex/latex/l3kernel/l3backend-xetex.def
+File: l3backend-xetex.def 2026-11-26 L3 backend support: XeTeX
+\g__graphics_track_int=\count325
+\g__pdfannot_backend_int=\count326
+\g__pdfannot_backend_link_int=\count327
+) (./main.aux
+Package babel Info: 'russian' activates 'russian' shorthands.
+(babel)             Reported on input line 5.
+)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Info: Redefining \th on input line 64.
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 64.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 64.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 64.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 64.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 64.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 64.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 64.
+LaTeX Font Info:    Redeclaring math accent \check on input line 64.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 64.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 64.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 64.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 64.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 64.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 64.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/TimesNewRoman(0)/m/n on input line 6
+4.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 64.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/m/n on input line 
+64.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/m/n on 
+input line 64.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/TimesNewRoman(0)/m/it on input line
+ 64.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/TimesNewRoman(0)/b/n on input line 
+64.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/Arial(0)/m/n on input line 64.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/CourierNew(0)/m/n on input line 64.
+
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/TimesNewRoman(0)/m/n --> TU/TimesNewRoman(0)/b/n on 
+input line 64.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/TimesNewRoman(0)/b/it on input lin
+e 64.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/Arial(0)/b/n on input line 64.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/CourierNew(0)/b/n on input line 64.
+
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(85.35826pt, 483.69687pt, 28.45274pt)
+* v-part:(T,H,B)=(56.9055pt, 717.00946pt, 71.13188pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=483.69687pt
+* \textheight=717.00946pt
+* \oddsidemargin=13.08827pt
+* \evensidemargin=13.08827pt
+* \topmargin=-54.36449pt
+* \headheight=14.0pt
+* \headsep=25.0pt
+* \topskip=14.0pt
+* \footskip=30.0pt
+* \marginparwidth=15.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=12.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: End \AtBeginDocument code.
+Package newfloat Info: Trying Plan B...
+Package babel Info: Main language set to 'russian'.
+File: tim-logo.png Graphic file (type bmp)
+<tim-logo.png>
+LaTeX Font Info:    Trying to load font information for U+msa on input line 80.
+
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 80.
+
+
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+Underfull \hbox (badness 3364) in paragraph at lines 80--80
+[]\TU/TimesNewRoman(0)/m/n/14.4 на тему: «Разработка приложения для учета прием
+а ветеринарных
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+
+ []
+
+[1
+
+] (./main.toc)
+\tf@toc=\write3
+\openout3 = `main.toc'.
+
+ [2] (./parts/intro.tex [3
+
+] [4]) (./parts/chapter1.tex [5]
+Глава 1.
+Package newfloat Info: Setting Plan B file extension to `lof'... on input line 
+2.
+LaTeX Font Info:    Font shape `TU/CourierNew(0)/m/n' will be
+(Font)              scaled to size 15.23143pt on input line 7.
+File: figures/fig_1.png Graphic file (type bmp)
+<figures/fig_1.png>
+[6
+
+] [7] [8]
+Underfull \hbox (badness 4954) in paragraph at lines 87--88
+[]\TU/TimesNewRoman(0)/m/n/14.4 Для десктопной версии проекта выбрана библиотек
+а \TU/TimesNewRoman(0)/b/n/14.4 PySide6 (Qt
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 87--88
+\TU/CourierNew(0)/m/n/14.4 QGridLayout\TU/TimesNewRoman(0)/m/n/14.4 , \TU/Couri
+erNew(0)/m/n/14.4 QFormLayout\TU/TimesNewRoman(0)/m/n/14.4 ), встроенные диалог
+и и календари
+ []
+
+
+Underfull \hbox (badness 4156) in paragraph at lines 87--88
+\TU/TimesNewRoman(0)/m/n/14.4 (\TU/CourierNew(0)/m/n/14.4 QDateEdit\TU/TimesNew
+Roman(0)/m/n/14.4 , \TU/CourierNew(0)/m/n/14.4 QTabWidget\TU/TimesNewRoman(0)/m
+/n/14.4 , \TU/CourierNew(0)/m/n/14.4 QListWidget\TU/TimesNewRoman(0)/m/n/14.4 )
+, а также полную стили-
+ []
+
+
+Underfull \hbox (badness 2582) in paragraph at lines 87--88
+\TU/TimesNewRoman(0)/m/n/14.4 зацию через таблицы стилей Qt Style Sheets (QSS) 
+[[]], что позволило
+ []
+
+[9] [10]
+Underfull \hbox (badness 2418) in paragraph at lines 115--116
+[]\TU/TimesNewRoman(0)/b/n/14.4 универсальность \TU/TimesNewRoman(0)/m/n/14.4 —
+ SQLite поддерживается как в настольных ОС
+ []
+
+[11]) (./parts/chapter2.tex [12]
+Глава 2.
+[13
+
+]
+File: figures/fig_2.png Graphic file (type bmp)
+<figures/fig_2.png>
+ [14]
+Underfull \hbox (badness 10000) in paragraph at lines 51--52
+[]\TU/CourierNew(0)/m/n/14.4 ui_desktop/ \TU/TimesNewRoman(0)/m/n/14.4 — дескто
+пный клиент на базе PySide6
+ []
+
+File: figures/fig_3.png Graphic file (type bmp)
+<figures/fig_3.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 67--68
+[]\TU/TimesNewRoman(0)/m/n/14.4 Таблица \TU/CourierNew(0)/m/n/14.4 preparations
+ \TU/TimesNewRoman(0)/m/n/14.4 хранит активные, приостановленные
+ []
+
+
+Underfull \hbox (badness 2261) in paragraph at lines 67--68
+\TU/TimesNewRoman(0)/m/n/14.4 (\TU/CourierNew(0)/m/n/14.4 is_paused = 1\TU/Time
+sNewRoman(0)/m/n/14.4 ) и мягко удалённые (\TU/CourierNew(0)/m/n/14.4 is_delete
+d = 1\TU/TimesNewRoman(0)/m/n/14.4 ) схемы об-
+ []
+
+
+Underfull \hbox (badness 1448) in paragraph at lines 67--68
+\TU/TimesNewRoman(0)/m/n/14.4 (например, \TU/CourierNew(0)/m/n/14.4 "0,3" \TU/T
+imesNewRoman(0)/m/n/14.4 для понедельника и четверга), а время приёмов — в
+ []
+
+[15]
+Underfull \hbox (badness 10000) in paragraph at lines 69--70
+[]\TU/TimesNewRoman(0)/m/n/14.4 Таблица \TU/CourierNew(0)/m/n/14.4 treatment_lo
+gs \TU/TimesNewRoman(0)/m/n/14.4 предназначена для фиксации кон-
+ []
+
+
+Underfull \hbox (badness 5302) in paragraph at lines 69--70
+\TU/TimesNewRoman(0)/m/n/14.4 кретных процедур по дате и времени. На тройку пол
+ей \TU/CourierNew(0)/m/n/14.4 (prep_id,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 69--70
+\TU/CourierNew(0)/m/n/14.4 treatment_date, treatment_time) \TU/TimesNewRoman(0)
+/m/n/14.4 наложено ограничение уни-
+ []
+
+
+Underfull \hbox (badness 1210) in paragraph at lines 69--70
+\TU/TimesNewRoman(0)/m/n/14.4 нажатии на отметку выполнения. В записи журнала д
+ублируются снимок
+ []
+
+
+Underfull \hbox (badness 1769) in paragraph at lines 74--75
+[]\TU/CourierNew(0)/m/n/14.4 ALL_DONE \TU/TimesNewRoman(0)/m/n/14.4 (зелёный, \
+TU/CourierNew(0)/m/n/14.4 #2E7D32\TU/TimesNewRoman(0)/m/n/14.4 ) — выполнены вс
+е обработки дня
+ []
+
+File: figures/fig_4.png Graphic file (type bmp)
+<figures/fig_4.png>
+
+Underfull \hbox (badness 1406) in paragraph at lines 88--89
+\TU/TimesNewRoman(0)/m/n/14.4 дату \TU/CourierNew(0)/m/n/14.4 target_date \TU/T
+imesNewRoman(0)/m/n/14.4 (с использованием стандартного модуля \TU/CourierNew(0
+)/m/n/14.4 datetime
+ []
+
+[16]
+File: figures/lst_1.png Graphic file (type bmp)
+<figures/lst_1.png>
+
+Underfull \hbox (badness 1173) in paragraph at lines 96--97
+[]\TU/TimesNewRoman(0)/m/n/14.4 Сначала проверяются границы курса (\TU/CourierN
+ew(0)/m/n/14.4 start_date \TU/TimesNewRoman(0)/m/n/14.4 и при наличии
+ []
+
+LaTeX Font Info:    Font shape `TU/CourierNew(0)/b/n' will be
+(Font)              scaled to size 12.10565pt on input line 103.
+LaTeX Font Info:    Font shape `TU/CourierNew(0)/m/n' will be
+(Font)              scaled to size 12.69287pt on input line 104.
+
+Overfull \hbox (3.46606pt too wide) in paragraph at lines 107--107
+[]|\TU/CourierNew(0)/m/n/12 target_date.weekday() 
+ []
+
+
+Overfull \hbox (31.51584pt too wide) in paragraph at lines 101--109
+[][] 
+ []
+
+
+Underfull \hbox (badness 4752) in paragraph at lines 111--112
+[]\TU/TimesNewRoman(0)/m/n/14.4 При построении чеклиста дня в методе \TU/Courie
+rNew(0)/m/n/14.4 get_day_treatments
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 111--112
+\TU/TimesNewRoman(0)/m/n/14.4 сначала считываются сохранённые записи из \TU/Cou
+rierNew(0)/m/n/14.4 treatment_logs \TU/TimesNewRoman(0)/m/n/14.4 за
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 111--112
+\TU/TimesNewRoman(0)/m/n/14.4 указанную дату, а затем к ним добавляются виртуал
+ьные плановые
+ []
+
+
+Underfull \hbox (badness 4765) in paragraph at lines 111--112
+\TU/TimesNewRoman(0)/m/n/14.4 элементы из активных (не поставленных на паузу) с
+хем, для которых
+ []
+
+[17]
+File: figures/lst_2.png Graphic file (type bmp)
+<figures/lst_2.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 125--127
+[]\TU/TimesNewRoman(0)/m/n/14.4 Отдельного внимания заслуживает защита историче
+ских дан-
+ []
+
+
+Underfull \hbox (badness 6445) in paragraph at lines 125--127
+\TU/TimesNewRoman(0)/m/n/14.4 ных при изменении расписания. Если пользователь р
+едактирует схему
+ []
+
+[18]
+Underfull \hbox (badness 1019) in paragraph at lines 135--136
+[]\TU/TimesNewRoman(0)/m/n/14.4 Для проверки полноты функциональности опишем че
+тыре основных
+ []
+
+[19]) (./parts/chapter3.tex [20]
+Глава 3.
+File: figures/lst_3.png Graphic file (type bmp)
+<figures/lst_3.png>
+
+Underfull \hbox (badness 3049) in paragraph at lines 13--15
+[]\TU/TimesNewRoman(0)/m/n/14.4 При первом запуске, когда таблица \TU/CourierNe
+w(0)/m/n/14.4 preparations \TU/TimesNewRoman(0)/m/n/14.4 пуста, метод
+ []
+
+[21
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 25--26
+[]\TU/TimesNewRoman(0)/m/n/14.4 Десктопное приложение реализовано в модуле
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 25--26
+\TU/CourierNew(0)/m/n/14.4 ui_desktop/main_window.py \TU/TimesNewRoman(0)/m/n/1
+4.4 с помощью класса
+ []
+
+
+Underfull \hbox (badness 1205) in paragraph at lines 25--26
+\TU/CourierNew(0)/m/n/14.4 DesktopMainWindow\TU/TimesNewRoman(0)/m/n/14.4 , уна
+следованного от \TU/CourierNew(0)/m/n/14.4 QWidget\TU/TimesNewRoman(0)/m/n/14.4
+ . Перед созданием
+ []
+
+
+Underfull \hbox (badness 2521) in paragraph at lines 25--26
+\TU/CourierNew(0)/m/n/14.4 QPalette \TU/TimesNewRoman(0)/m/n/14.4 и применяет е
+диную таблицу стилей \TU/CourierNew(0)/m/n/14.4 LIGHT_STYLESHEET
+ []
+
+File: figures/fig_5.png Graphic file (type bmp)
+<figures/fig_5.png>
+[22]
+File: figures/fig_6.png Graphic file (type bmp)
+<figures/fig_6.png>
+ [23]
+File: figures/fig_7.png Graphic file (type bmp)
+<figures/fig_7.png>
+File: figures/fig_8.png Graphic file (type bmp)
+<figures/fig_8.png>
+ [24]
+Underfull \hbox (badness 10000) in paragraph at lines 75--76
+[]\TU/TimesNewRoman(0)/m/n/14.4 При изменении состояния флажка в чеклисте дня и
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 75--76
+\TU/TimesNewRoman(0)/m/n/14.4 десктопный, и мобильный интерфейсы вызывают метод
+
+ []
+
+File: figures/lst_4.png Graphic file (type bmp)
+<figures/lst_4.png>
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--84
+[]\TU/TimesNewRoman(0)/m/n/14.4 Использование SQL-конструкции \TU/CourierNew(0)
+/m/n/14.4 ON CONFLICT(prep_id,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--84
+\TU/CourierNew(0)/m/n/14.4 treatment_date, treatment_time) DO UPDATE SET
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 83--84
+\TU/CourierNew(0)/m/n/14.4 is_done = excluded.is_done \TU/TimesNewRoman(0)/m/n/
+14.4 позволяет безопасно переключать
+ []
+
+[25] [26]
+Underfull \hbox (badness 2707) in paragraph at lines 89--90
+[]\TU/TimesNewRoman(0)/m/n/14.4 Мобильное приложение «АгроЖурнал АПК» реализова
+но в модуле
+ []
+
+
+Underfull \hbox (badness 3668) in paragraph at lines 91--92
+[]\TU/TimesNewRoman(0)/m/n/14.4 В верхней части экрана закреплена панель с назв
+анием приложе-
+ []
+
+
+Underfull \hbox (badness 1708) in paragraph at lines 91--92
+\TU/TimesNewRoman(0)/m/n/14.4 ния, чипами фильтрации направлений (\TU/CourierNe
+w(0)/m/n/14.4 ft.Chip\TU/TimesNewRoman(0)/m/n/14.4 : «Все», «ВЕТ», «СЗР»)
+ []
+
+File: figures/fig_9_0.png Graphic file (type bmp)
+<figures/fig_9_0.png>
+File: figures/fig_9_1.png Graphic file (type bmp)
+<figures/fig_9_1.png>
+File: figures/fig_9_2.png Graphic file (type bmp)
+<figures/fig_9_2.png>
+[27]
+Overfull \hbox (4.87943pt too wide) in paragraph at lines 108--118
+[][] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 120--121
+[]\TU/TimesNewRoman(0)/m/n/14.4 В мобильной версии диалог добавления и редактир
+ова-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 120--121
+\TU/TimesNewRoman(0)/m/n/14.4 ния схемы дополнительно оптимизирован под узкий в
+ертикаль-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 120--121
+\TU/TimesNewRoman(0)/m/n/14.4 ный экран: все поля формы размещены в прокручивае
+мом столбце
+ []
+
+
+Underfull \hbox (badness 7595) in paragraph at lines 120--121
+\TU/CourierNew(0)/m/n/14.4 ft.Column(scroll=ft.ScrollMode.AUTO)\TU/TimesNewRoma
+n(0)/m/n/14.4 , а выбор дней неде-
+ []
+
+
+Underfull \hbox (badness 1424) in paragraph at lines 120--121
+\TU/TimesNewRoman(0)/m/n/14.4 ли реализован в виде переносимой строки компактны
+х чипов \TU/CourierNew(0)/m/n/14.4 ft.Chip\TU/TimesNewRoman(0)/m/n/14.4 .
+ []
+
+
+Underfull \hbox (badness 3291) in paragraph at lines 120--121
+\TU/TimesNewRoman(0)/m/n/14.4 Ошибки заполнения формы и подтверждения действий 
+выводятся через
+ []
+
+) (./parts/chapter4.tex [28]
+Глава 4.
+
+Overfull \hbox (3.46606pt too wide) in paragraph at lines 15--15
+[]|\TU/CourierNew(0)/m/n/12 test_recurrence_rules|  
+ []
+
+
+Overfull \hbox (125.33746pt too wide) in paragraph at lines 16--16
+[]|\TU/CourierNew(0)/m/n/12 test_treatment_status_and_withdrawals|  
+ []
+
+
+Overfull \hbox (102.48657pt too wide) in paragraph at lines 17--17
+[]|\TU/CourierNew(0)/m/n/12 test_soft_delete_preserves_history|  
+ []
+
+File: figures/fig_10.png Graphic file (type bmp)
+<figures/fig_10.png>
+[29
+
+] [30] [31] [32]) (./parts/conclusion.tex [33]
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+[]\TU/TimesNewRoman(0)/m/n/14.4 В практической части спроектирована архитектура
+ «одно яд-
+ []
+
+
+Underfull \hbox (badness 5970) in paragraph at lines 7--8
+\TU/TimesNewRoman(0)/m/n/14.4 ро — два клиента», описаны таблицы базы данных \T
+U/CourierNew(0)/m/n/14.4 preparations
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+\TU/TimesNewRoman(0)/m/n/14.4 и \TU/CourierNew(0)/m/n/14.4 treatment_logs\TU/Ti
+mesNewRoman(0)/m/n/14.4 , алгоритм определения пяти цветовых стату-
+ []
+
+
+Underfull \hbox (badness 7685) in paragraph at lines 7--8
+\TU/TimesNewRoman(0)/m/n/14.4 сов календарного дня и механизм защиты историческ
+их записей при
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+\TU/TimesNewRoman(0)/m/n/14.4 изменении или удалении схем. Реализованы десктопн
+ое приложе-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+\TU/TimesNewRoman(0)/m/n/14.4 ние (\TU/CourierNew(0)/m/n/14.4 ui_desktop/main_w
+indow.py\TU/TimesNewRoman(0)/m/n/14.4 ) и мобильное приложение
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+\TU/TimesNewRoman(0)/m/n/14.4 (\TU/CourierNew(0)/m/n/14.4 ui_mobile/main_app.py
+\TU/TimesNewRoman(0)/m/n/14.4 ), проведено модульное и сценарное те-
+ []
+
+[34
+
+]) (./parts/bibliography.tex [35]
+Underfull \hbox (badness 2799) in paragraph at lines 15--16
+\TU/TimesNewRoman(0)/m/n/14.4 доступа: $[][][][][] [] [] [] [][][] [] [][] [] [
+][] [] [][][][][][][][][][][][][][][]$, свободный. – Дата обращения:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16--17
+[]\TU/TimesNewRoman(0)/m/n/14.4 Python-QML integration [Электронный ресурс] // 
+Qt for Python
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16--17
+\TU/TimesNewRoman(0)/m/n/14.4 Documentation. – Режим доступа: $[][][][][] [] []
+ [] [][][] [] [][] [] [][] [] [][][][][][][][][][][] [] [][][][][][][][][] []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16--17
+[][][][][][][][][][][][][][] [] [][][][][][][][][][][][][][] [] [][][][]$\TU/Ti
+mesNewRoman(0)/m/n/14.4 , свободный. – Дата обращения:
+ []
+
+[36
+
+
+]
+Underfull \hbox (badness 5417) in paragraph at lines 17--18
+\TU/TimesNewRoman(0)/m/n/14.4 – Режим доступа: $[][][][][] [] [] [] [][][][] []
+ [][][][][][][] [] [][][] [] [][][][][][][][][] [] [][][][][][][][][][][][][][]
+[][][][][][][][][]$,
+ []
+
+
+Underfull \hbox (badness 1838) in paragraph at lines 18--19
+\TU/TimesNewRoman(0)/m/n/14.4 – Режим доступа: $[][][][][] [] [] [] [][][][] []
+ [][][][] [] [][][][]$, свободный. – Дата обращения:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 20--21
+[]\TU/TimesNewRoman(0)/m/n/14.4 ON CONFLICT (UPSERT) Clause [Электронный ресурс
+] // SQLite
+ []
+
+
+Underfull \hbox (badness 1377) in paragraph at lines 20--21
+\TU/TimesNewRoman(0)/m/n/14.4 Documentation. – Режим доступа: $[][][][][] [] []
+ [] [][][] [] [][][][][][] [] [][][] [] [][][][] [] [][][][][][] [] [][][][]$,
+ []
+
+
+Underfull \hbox (badness 4518) in paragraph at lines 22--23
+[]\TU/TimesNewRoman(0)/m/n/14.4 Федеральный закон от 29.12.2006 № 264-ФЗ «О раз
+витии сельско-
+ []
+
+
+Underfull \hbox (badness 3343) in paragraph at lines 22--23
+\TU/TimesNewRoman(0)/m/n/14.4 го хозяйства» [Электронный ресурс]. – Режим досту
+па: $[][][][][] [] [] [] [][][] []
+ []
+
+[37]
+Underfull \hbox (badness 3872) in paragraph at lines 28--29
+[]\TU/TimesNewRoman(0)/m/n/14.4 Гамма Э., Хелм Р., Джонсон Р., Влиссидес Дж. Пр
+иёмы объектно-
+ []
+
+
+Underfull \hbox (badness 2057) in paragraph at lines 34--35
+[]\TU/TimesNewRoman(0)/m/n/14.4 PEP 484 — Type Hints [Электронный ресурс] // Py
+thon Enhancement
+ []
+
+[38]
+Underfull \hbox (badness 2142) in paragraph at lines 38--39
+[]\TU/TimesNewRoman(0)/m/n/14.4 Packaging app for distribution: flet build [Эле
+ктронный ресурс] // Flet
+ []
+
+
+Underfull \hbox (badness 1365) in paragraph at lines 40--41
+[]\TU/TimesNewRoman(0)/m/n/14.4 datetime — Basic date and time types [Электронн
+ый ресурс] // Python
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 42--43
+[]\TU/TimesNewRoman(0)/m/n/14.4 unittest — Unit testing framework [Электронный 
+ресурс] // Python
+ []
+
+) [39] (./main.aux)
+ ***********
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-11-26>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 11116 strings out of 467538
+ 233847 string characters out of 5419304
+ 712998 words of memory out of 5000000
+ 40257 multiletter control sequences out of 15000+600000
+ 636125 words of font info for 118 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 83i,10n,115p,825b,375s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on main.pdf (39 pages).

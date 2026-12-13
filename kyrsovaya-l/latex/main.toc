@@ -1,0 +1,32 @@
+\babel@toc {russian}{}\relax 
+\contentsline {chapter}{Введение}{3}{}%
+\contentsline {chapter}{\numberline {1.}Теоретическая часть}{6}{}%
+\contentsline {section}{\numberline {1.1.\relax }Особенности учёта ветпрепаратов и СЗР в АПК}{6}{}%
+\contentsline {section}{\numberline {1.2.\relax }Периодичность обработок и сроки ожидания (каренция)}{7}{}%
+\contentsline {section}{\numberline {1.3.\relax }Профессиональные приложения и слоистая архитектура}{8}{}%
+\contentsline {section}{\numberline {1.4.\relax }Технологии для десктопного приложения}{9}{}%
+\contentsline {section}{\numberline {1.5.\relax }Технологии для мобильного приложения}{10}{}%
+\contentsline {section}{\numberline {1.6.\relax }Хранение данных в SQLite}{11}{}%
+\contentsline {section}{\numberline {1.7.\relax }Удобство использования и эргономика интерфейса}{11}{}%
+\contentsline {chapter}{\numberline {2.}Проектирование системы}{13}{}%
+\contentsline {section}{\numberline {2.1.\relax }Требования к системе}{13}{}%
+\contentsline {section}{\numberline {2.2.\relax }Архитектура решения}{14}{}%
+\contentsline {section}{\numberline {2.3.\relax }Модель данных и статусы календарного дня}{15}{}%
+\contentsline {section}{\numberline {2.4.\relax }Правила периодичности и формирование расписания}{17}{}%
+\contentsline {section}{\numberline {2.5.\relax }Расчёт сроков ожидания и сохранение истории}{18}{}%
+\contentsline {section}{\numberline {2.6.\relax }Сценарии использования}{19}{}%
+\contentsline {chapter}{\numberline {3.}Реализация десктопного и мобильного приложений}{21}{}%
+\contentsline {section}{\numberline {3.1.\relax }Запуск приложений и инициализация базы данных}{21}{}%
+\contentsline {section}{\numberline {3.2.\relax }Десктопное приложение: календарь и журнал дня}{22}{}%
+\contentsline {section}{\numberline {3.3.\relax }Реестр препаратов и контроль сроков ожидания}{23}{}%
+\contentsline {section}{\numberline {3.4.\relax }Диалог добавления и редактирования схемы обработки}{24}{}%
+\contentsline {section}{\numberline {3.5.\relax }Фиксация отметок и защита истории в ядре}{25}{}%
+\contentsline {section}{\numberline {3.6.\relax }Мобильное приложение на Flet: экраны и навигация}{27}{}%
+\contentsline {section}{\numberline {3.7.\relax }Сопоставление элементов интерфейса десктопного и мобильного клиентов}{28}{}%
+\contentsline {chapter}{\numberline {4.}Испытания и внедрение}{29}{}%
+\contentsline {section}{\numberline {4.1.\relax }Тестирование приложений}{29}{}%
+\contentsline {section}{\numberline {4.2.\relax }Развёртывание, результаты и ограничения}{31}{}%
+\contentsline {section}{\numberline {4.3.\relax }Частые проблемы и их решение}{31}{}%
+\contentsline {section}{\numberline {4.4.\relax }Направления развития}{32}{}%
+\contentsline {chapter}{Заключение}{33}{}%
+\contentsline {chapter}{Библиографический список}{36}{}%

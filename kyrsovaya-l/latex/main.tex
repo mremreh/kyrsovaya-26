@@ -1,0 +1,96 @@
+% !TEX program = xelatex
+\documentclass[14pt,a4paper]{extreport}
+
+\usepackage{timcw}   % стиль оформления кафедры (титульник, оглавление, заголовки)
+
+% ============================================================
+%  ШРИФТЫ: берётся первый найденный в системе вариант
+%  (на Windows это Times New Roman, Arial, Courier New)
+% ============================================================
+\IfFontExistsTF{Times New Roman}{%
+  \setmainfont{Times New Roman}[Ligatures=TeX]
+  \setsansfont{Arial}[Ligatures=TeX]
+  \setmonofont{Courier New}[Scale=MatchLowercase]
+}{\IfFontExistsTF{Liberation Serif}{%
+  \setmainfont{Liberation Serif}[Ligatures=TeX]
+  \setsansfont{Liberation Sans}[Ligatures=TeX]
+  \setmonofont{Liberation Mono}[Scale=MatchLowercase]
+}{%
+  \setmainfont{PT Serif}[Ligatures=TeX]
+  \setsansfont{PT Sans}[Ligatures=TeX]
+  \setmonofont{PT Mono}[Ligatures=TeX]
+}}
+
+% ============================================================
+%  ДОПОЛНИТЕЛЬНЫЕ ПАКЕТЫ
+% ============================================================
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{array,booktabs}
+\usepackage{caption}
+\usepackage{chngcntr}
+\usepackage{enumitem}
+\usepackage{placeins}
+\usepackage{url}
+\urlstyle{same}
+
+% компактное оглавление (помещается на одной странице)
+\setlength{\cftbeforechapskip}{5pt}
+\setlength{\cftbeforesecskip}{0pt}
+\setlength{\parindent}{1.25cm}
+\sloppy
+
+% Рисунки, таблицы и листинги нумеруются сквозно по всей работе
+\counterwithout{figure}{chapter}
+\counterwithout{table}{chapter}
+
+% Подписи: «Рисунок 1 – Название»
+\renewcommand{\figurename}{Рисунок}
+\renewcommand{\tablename}{Таблица}
+\captionsetup{font=small,labelsep=endash,justification=centering}
+\captionsetup[table]{justification=raggedright,singlelinecheck=false,position=above}
+
+% Списки
+\setlist{nosep,leftmargin=1.25cm}
+
+% ============================================================
+%  ЛИСТИНГИ (вставлены как картинки): подпись «Листинг N – ...»
+% ============================================================
+\DeclareCaptionType{codeimg}[Листинг][]
+\counterwithout{codeimg}{chapter}
+\captionsetup[codeimg]{justification=raggedright,singlelinecheck=false}
+
+\begin{document}
+
+\begin{singlespacing}
+% ------------------------------------------------------------
+%  ТИТУЛЬНЫЙ ЛИСТ
+%  #1 тема, #2 группа, #3 ФИО, #4 город и год, #5 направление, #6 направленность
+% ------------------------------------------------------------
+\renewcommand{\cwcourse}{2}
+\renewcommand{\cwsubject}{Разработка профессиональных приложений}
+\renewcommand{\cwsupervisor}{Калитвин В.\,А.}
+\cwtitle
+  {Разработка приложения для учета приема ветеринарных препаратов и средств защиты растений в АПК}
+  {Д-Э-21-25}
+  {Ремизов Н.\,А.}
+  {Москва 2026}
+  {09.03.02 Информационные системы и технологии}
+  {Большие данные и машинное обучение}
+
+\renewcommand{\contentsname}{\hfill Содержание\hfill}
+\setcounter{tocdepth}{1}
+\tableofcontents
+\end{singlespacing}
+\newpage
+
+\input{parts/intro}
+\input{parts/chapter1}
+\input{parts/chapter2}
+\input{parts/chapter3}
+\input{parts/chapter4}
+\input{parts/conclusion}
+\input{parts/bibliography}
+
+\end{document}
